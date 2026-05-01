@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rontoms | East Burnside, Portland OR</title>
+  <meta name="description" content="Rontoms is a cocktail bar and live music venue on East Burnside in Portland, Oregon. Outdoor patio, Sunday Sessions concert series, happy hour daily 3-6:30pm. 21 and over." />
+  <meta property="og:title" content="Rontoms | East Burnside, Portland OR" />
+  <meta property="og:description" content="Cocktails, live music, and a patio that runs year-round. 600 E Burnside, Portland." />
+  <meta property="og:image" content="https://neonframewebdev.github.io/rontoms/assets/exterior_1.jpg" />
+  <meta property="og:url" content="https://neonframewebdev.github.io/rontoms/" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div id="loader" aria-hidden="true">
+    <img src="assets/logo.png" alt="" id="loader-logo" />
+  </div>
+
+  <!-- NAV -->
+  <nav id="nav">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-brand">
+        <!-- logo.png has white background; mix-blend-mode: multiply handles this on dark nav bg -->
+        <img src="assets/logo.png" alt="Rontoms" id="nav-logo" />
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#cocktails">Cocktails</a></li>
+        <li><a href="#food">Food</a></li>
+        <li><a href="#patio">The Patio</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#find-us">Find Us</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- MOBILE DRAWER -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <a href="#cocktails" class="drawer-link">Cocktails</a>
+    <a href="#food" class="drawer-link">Food</a>
+    <a href="#patio" class="drawer-link">The Patio</a>
+    <a href="#events" class="drawer-link">Events</a>
+    <a href="#find-us" class="drawer-link">Find Us</a>
+  </div>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg" style="background-image: url('assets/exterior_1.jpg');"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">EAST BURNSIDE / PORTLAND</p>
+      <h1 class="hero-headline">East Burnside's best reason to stay out late.</h1>
+      <p class="hero-sub">Cocktails, live music, and a patio that runs year-round. 600 E Burnside, Portland.</p>
+      <div class="hero-ctas">
+        <a href="#cocktails" class="btn btn-primary">See the Menu</a>
+        <a href="#find-us" class="btn btn-outline">Get Directions</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- THE BAR (ABOUT) -->
+  <section id="about" class="section-slate reveal-section">
+    <div class="container about-grid">
+      <div class="about-copy reveal-block">
+        <p class="eyebrow">THE BAR</p>
+        <h2 class="section-title">Made for every season.</h2>
+        <p>Rontoms has been on East Burnside long enough to become the bar people give directions by. Concrete floors, leather lounge chairs, a fireplace, and a patio built for every season. Heaters, firepits, and a misting system on the stage so the weather doesn't run the show.</p>
+        <p>No reservations. First come, first served. 21 and over.</p>
+      </div>
+      <div class="about-photo reveal-block">
+        <!-- interior_2.jpg: empty daytime interior, Barcelona chairs, fireplace, exposed steel columns -->
+        <img src="assets/interior_2.jpg" alt="Rontoms interior with leather lounge chairs and fireplace" class="about-img" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <!-- COCKTAILS (cream section) -->
+  <section id="cocktails" class="section-cream">
+    <div class="container">
+      <div class="reveal-block">
+        <p class="eyebrow eyebrow-dark">COCKTAILS</p>
+        <h2 class="section-title section-title-dark">Built to order.</h2>
+        <p class="section-intro-dark">Named cocktails, built to order. A handful change with the season.</p>
+      </div>
+
+      <!-- Happy Hour Banner -->
+      <div class="happy-hour-banner reveal-block">
+        Happy Hour: specialty cocktails half off, 3:00pm - 6:30pm daily.
+      </div>
+
+      <div class="menu-columns reveal-block">
+        <div class="menu-col">
+          <h3 class="menu-col-heading">SPECIALTY COCKTAILS</h3>
+          <ul class="menu-list">
+            <li class="menu-item"><span class="menu-name">Prohibitionist</span></li>
+            <li class="menu-item"><span class="menu-name">Halloween</span></li>
+            <li class="menu-item"><span class="menu-name">Stop The Clocks</span></li>
+            <li class="menu-item"><span class="menu-name">Subdue</span></li>
+            <li class="menu-item"><span class="menu-name">Sad Little Boat</span></li>
+            <li class="menu-item"><span class="menu-name">Vitamin D</span></li>
+            <li class="menu-item"><span class="menu-name">Urban Cowboy</span></li>
+            <li class="menu-item"><span class="menu-name">Habitat</span></li>
+            <li class="menu-item"><span class="menu-name">Dark Mountain</span></li>
+            <li class="menu-item"><span class="menu-name">The Visit</span></li>
+            <li class="menu-item"><span class="menu-name">Dr. Cucumber</span></li>
+            <li class="menu-item"><span class="menu-name">Marcy Pass Me</span></li>
+          </ul>
+        </div>
+        <div class="menu-col">
+          <h3 class="menu-col-heading">SEASONAL HOT DRINKS</h3>
+          <ul class="menu-list menu-list-described">
+            <li class="menu-item-described">
+              <span class="menu-name">Where The Buffalo Roam</span>
+              <span class="menu-desc">Buffalo Trace, house-spiced Borghese, lemon, cranberry bitters</span>
+            </li>
+            <li class="menu-item-described">
+              <span class="menu-name">Mitigating Factor</span>
+              <span class="menu-desc">Pepper pineapple, Blanco Tequila, mezcal, death agave, agave, grapefruit juice</span>
+            </li>
+            <li class="menu-item-described">
+              <span class="menu-name">Hot Mess</span>
+              <span class="menu-desc">Apple cider, vanilla cinnamon whiskey, orange juice, simple syrup</span>
+            </li>
+          </ul>
+
+          <div class="menu-col-spacer"></div>
+
+          <h3 class="menu-col-heading">MENU PHOTO</h3>
+          <!-- interior_3.jpg: patio table at night with menu card visible -->
+          <img src="assets/interior_3.jpg" alt="Rontoms cocktail menu" class="menu-photo" loading="lazy" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOD -->
+  <section id="food" class="section-dark">
+    <div class="container">
+      <div class="reveal-block">
+        <p class="eyebrow">FOOD</p>
+        <h2 class="section-title">More ground than most cocktail bars.</h2>
+        <p class="section-intro">The food menu covers more ground than most cocktail bars.</p>
+      </div>
+      <div class="food-grid reveal-block">
+        <!-- dish_4.jpg leads: oysters, premium signal -->
+        <div class="food-photo-wrap">
+          <img src="assets/dish_4.jpg" alt="Oysters on ice with cocktail sauce and mignonette" loading="lazy" />
+        </div>
+        <div class="food-photo-wrap">
+          <img src="assets/dish_1.jpg" alt="Teriyaki chicken skewers and food spread" loading="lazy" />
+        </div>
+        <div class="food-photo-wrap">
+          <img src="assets/dish_2.jpg" alt="Steak tacos with purple cabbage slaw" loading="lazy" />
+        </div>
+        <div class="food-photo-wrap">
+          <img src="assets/dish_3.jpg" alt="Fish tacos with micro-greens in the sun" loading="lazy" />
+        </div>
+      </div>
+      <div class="food-menu reveal-block">
+        <div class="food-category">
+          <h3 class="food-cat-heading">SMALL PLATES</h3>
+          <ul class="food-items">
+            <li>Oysters (12-count, cocktail sauce, mignonette)</li>
+            <li>Deviled Eggs</li>
+            <li>Crab Cakes</li>
+            <li>Teriyaki Chicken Skewers</li>
+            <li>Chardonnay and Thyme Brie Fondue</li>
+            <li>Tomato Soup and Grilled Cheese</li>
+            <li>Hummus and Veggies with Pita</li>
+          </ul>
+        </div>
+        <div class="food-category">
+          <h3 class="food-cat-heading">TACOS</h3>
+          <ul class="food-items">
+            <li>Steak Tacos</li>
+            <li>Chicken Tacos</li>
+            <li>Shrimp Tacos</li>
+          </ul>
+        </div>
+        <div class="food-category">
+          <h3 class="food-cat-heading">MAINS</h3>
+          <ul class="food-items">
+            <li>Classic Burger</li>
+            <li>Mac and Cheese</li>
+            <li>Ahi Salad</li>
+            <li>Steaks</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- THE PATIO + SUNDAY SESSIONS -->
+  <section id="patio" class="section-slate">
+    <!-- Full-width photo strip: exterior_2.jpg stage daytime with drum kit and misting system -->
+    <div class="patio-strip">
+      <img src="assets/exterior_2.jpg" alt="Rontoms A-frame cedar stage with drum kit and misting system" loading="lazy" />
+    </div>
+    <div class="container patio-grid">
+      <div class="patio-copy reveal-block">
+        <p class="eyebrow">THE PATIO + SUNDAY SESSIONS</p>
+        <h2 class="section-title">The stage is permanent.</h2>
+        <p>Every Sunday. Outdoor stage, live music, the cedar pavilion that's been there since the beginning.</p>
+        <p>The series runs under @rontomssundays. Check Instagram for who's playing.</p>
+        <p>The patio runs year-round. Heaters, tabletop firepits, and a misting system on the A-frame stage so the weather doesn't run the show.</p>
+        <p class="patio-private">Available for private bookings. Reach out directly: <a href="mailto:manager@rontoms.net">manager@rontoms.net</a></p>
+      </div>
+      <div class="patio-photo reveal-block">
+        <!-- exterior_3.jpg: garden corridor / bamboo shot -->
+        <img src="assets/exterior_3.jpg" alt="Rontoms back patio garden corridor with bamboo and string lights" loading="lazy" class="patio-atmosphere-img" />
+      </div>
+    </div>
+  </section>
+
+  <!-- EVENTS -->
+  <section id="events" class="section-dark">
+    <div class="container">
+      <div class="reveal-block">
+        <p class="eyebrow">EVENTS</p>
+        <h2 class="section-title">What's coming up.</h2>
+      </div>
+      <div class="events-list reveal-block">
+        <p class="events-instagram">Events posted at <a href="https://www.instagram.com/rontomssundays/" target="_blank" rel="noopener">@rontomssundays</a> on Instagram.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DRINKS GALLERY (no section title per spec) -->
+  <section id="gallery" class="section-dark gallery-section" aria-label="Drinks gallery">
+    <div class="drinks-strip">
+      <div class="drinks-track">
+        <!-- drink_1.jpg: amber iced cocktail in Collins glass, string lights bokeh -->
+        <img src="assets/drink_1.jpg" alt="Amber cocktail at Rontoms" loading="lazy" class="drink-photo" />
+        <!-- drink_2.jpg: dark amber cocktail, brick wall, afternoon light -->
+        <img src="assets/drink_2.jpg" alt="Cocktail at Rontoms bar" loading="lazy" class="drink-photo" />
+        <!-- drink_3.jpg: clear cocktail with cinnamon stick, sunlight -->
+        <img src="assets/drink_3.jpg" alt="Afternoon cocktail at Rontoms" loading="lazy" class="drink-photo" />
+        <!-- interior_1.jpg: packed bar at night -->
+        <img src="assets/interior_1.jpg" alt="Rontoms bar packed at night" loading="lazy" class="drink-photo" />
+      </div>
+    </div>
+  </section>
+
+  <!-- FIND US -->
+  <section id="find-us" class="section-slate">
+    <div class="container find-grid">
+      <div class="find-info reveal-block">
+        <p class="eyebrow">FIND US</p>
+        <h2 class="section-title">Hours + Info</h2>
+
+        <table class="hours-table">
+          <tbody>
+            <tr>
+              <td class="hours-day">Mon - Wed</td>
+              <td class="hours-time">11:30 am - 1:00 am</td>
+            </tr>
+            <tr>
+              <td class="hours-day">Thu - Fri</td>
+              <td class="hours-time">11:30 am - 2:30 am</td>
+            </tr>
+            <tr>
+              <td class="hours-day">Sat</td>
+              <td class="hours-time">1:00 pm - 2:30 am</td>
+            </tr>
+            <tr>
+              <td class="hours-day">Sun</td>
+              <td class="hours-time">1:00 pm - 1:00 am</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="find-address">
+          <p>600 E Burnside St, Portland, OR 97214</p>
+          <!-- Phone: using (971) 888-4186 from rontoms.net per build instructions.
+               DISCREPANCY NOTE: third-party sources (Timeout, Nextdoor, Restaurantji) list (503) 236-4536.
+               Both numbers noted in brand brief. Site canonical number used here.
+               Pulse: please verify before pitch delivery. -->
+          <p><a href="tel:+19718884186">(971) 888-4186</a></p>
+        </div>
+
+        <div class="find-policy">
+          <p>21 and over. No minors.</p>
+          <p>Sorry, we don't take reservations. Seating is first come, first served.</p>
+          <p>Wheelchair accessible. Pet friendly.</p>
+        </div>
+      </div>
+      <div class="find-map reveal-block">
+        <iframe
+          src="https://www.google.com/maps?q=600+E+Burnside+St+Portland+OR+97214&output=embed&z=16"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Rontoms location: 600 E Burnside St, Portland OR"
+        ></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">
+        <!-- hang-glider mark only, ~32px, mix-blend-mode: multiply for logo on dark bg -->
+        <img src="assets/logo.png" alt="Rontoms" />
+      </div>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/rontomssundays/" target="_blank" rel="noopener">@rontomssundays</a>
+      </div>
+      <div class="footer-copy">
+        <p>&copy; 2026 Rontoms. 600 E Burnside, Portland OR.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js" type="module"></script>
+</body>
+</html>
